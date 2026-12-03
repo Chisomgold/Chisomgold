@@ -1,9 +1,9 @@
-- 👋 Hi, I’m Halimat Chisom (Dexter)
-- 👀 I’m a PhD student spending more than half of my time analysing biomedical and genomics data. My focus at the moment is cancer genome and epigenome, but I'm also interested in gastrointestinal disorders.
-- 🌱 I have a working knowledge of molecular docking, computational drug design, and data analytics using differennt softwares and webservers. I'm also skilled at Python, R, MySQL, and Bash scripting.
-- 💞️ I’d love to collaborate on any project related to biological data analysis and biomedical/genomics education/communication. 
-- 📫 You can chat with me on [linkedIn](https://www.linkedin.com/in/halimat-chisom-atanda/).
-- 👩‍💻🖊 I write too. [Visit my website](https://sites.google.com/view/halimatchisom/).
+- 👋 Hi, I’m Halimat Chisom
+- 👀 I’m a bioinformatician, a technical writer, and a lot of other things in between.
+- 🌱 I love being challenged professionally, learning new things and helping others grow as I grow. 
+- 💞️ I like a healthy dose of variety. It's one of the reasons I sign up for hackathons and volunteer on organisation committees. I’m open to collaborating on projects related to biological data analysis and technical/science communication. 
+- 📫 You can chat with me on [LinkedIn](https://www.linkedin.com/in/halimat-chisom-atanda/).
+- 🖊 Interested in what I've written? [Visit my website](https://sites.google.com/view/halimatchisom/).
 
 <!---
 Chisomgold/Chisomgold is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
